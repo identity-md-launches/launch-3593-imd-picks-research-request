@@ -1,0 +1,4 @@
+# Keep the requested deliverable visible despite the local artifacts exclusion.
+!/artifacts/
+/artifacts/*
+!/artifacts/specialist-stats.md
